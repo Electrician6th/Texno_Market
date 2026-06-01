@@ -1,0 +1,41 @@
+﻿<Window x:Class="Texno_Markett.LogWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Texno_Markett"
+        mc:Ignorable="d"
+        Title="Авторизация" Height="300"  Width="450" ResizeMode="NoResize" Loaded="Window_Loaded" WindowStartupLocation="CenterScreen">
+    <Grid   Background="LightSteelBlue">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Text="Авторизация" Grid.Column="1" Grid.Row="1" FontSize="25" HorizontalAlignment="Center" Foreground="White"/>
+        <TextBlock Text="Логин" Grid.Column="1" Grid.Row="3" FontSize="15" Foreground="White"/>
+        <TextBlock Text="Пароль" Grid.Column="1" Grid.Row="5" FontSize="15"  Foreground="White"/>
+
+        <TextBox Name="LoginTb" Grid.Row="4" Grid.Column="1"/>
+        <PasswordBox Name="PasswordPb" Grid.Row="6" Grid.Column="1"/>
+
+        <CheckBox Name="RememberCmb"  Content="Запомнить меня" FontSize="15" Grid.Row="7" Grid.Column="1"/>
+
+        <Button Name="AutorezationBtn" Grid.Column="1" Grid.Row="9" Margin="0 0 130 0" Content="Войти" Click="AutorezationBtn_Click" />
+        <Button Name="CancelBtn" Grid.Column="1" Grid.Row="9" Margin="130 0 0 0" Content="Отмена" Click="CancelBtn_Click" />
+    </Grid>
+</Window>
